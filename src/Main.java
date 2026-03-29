@@ -15,15 +15,15 @@ public class Main {
             int k = scanner.nextInt();
             nums.add(k);
         }
-        System.out.println("Максимальное число: " + MaxVal(nums));
+        System.out.println("Минимальное число: " + MinVal(nums));
     }
 
-    public static int MaxVal(ArrayList<Integer> list){
-        int max = 0;
+    public static int MinVal(ArrayList<Integer> list){
+        int min = 0;
         for (int i = 0; i < list.size(); i++) {
-            max = Math.max(max, list.get(i));
+            min = Math.min(min, list.get(i));
         }
-        return max;
+        return min;
     }
 
 }
